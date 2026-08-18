@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "harmonyos-issue-resolution",
+  "displayName": "HarmonyOS Issue Resolution",
+  "description": "Resolve HarmonyOS issue tickets through code analysis, log correlation, targeted instrumentation, and user-assisted device retesting.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Alentaoker"
+  },
+  "homepage": "https://github.com/Alentaoker/claude-harmonyos-issue-resolution",
+  "repository": "https://github.com/Alentaoker/claude-harmonyos-issue-resolution",
+  "license": "MIT",
+  "keywords": [
+    "harmonyos",
+    "arkts",
+    "debugging",
+    "issue-resolution",
+    "hilog"
+  ]
+}
